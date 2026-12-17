@@ -1,0 +1,1 @@
+8|1.0.1|纯文本发布方式上线，公告改 notice.txt，版本改 update.txt
